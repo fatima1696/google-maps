@@ -1,0 +1,65 @@
+name: Render Google Maps Traffic 3D Short
+
+on:
+  workflow_dispatch:
+    inputs:
+      regenerate_audio:
+        description: 'Regenerate TTS narration, SFX, and subtitles from audio/script.txt'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+  push:
+    branches: [ main, master ]
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install FFmpeg and Fonts
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-liberation
+
+      - name: Install Three.js
+        run: npm install --no-audit --no-fund
+
+      - name: Install Python dependencies & Playwright Chromium
+        run: |
+          pip install playwright edge-tts
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: Regenerate Narration, SFX & Timeline (optional or if master.wav missing)
+        if: ${{ inputs.regenerate_audio == 'true' || !hashFiles('audio/master.wav') }}
+        run: |
+          python audio/generate_tts.py
+          ffmpeg -y -i audio/vocals_raw.mp3 -ar 48000 -ac 2 audio/vocals.wav
+          python sfx/gen_sfx.py
+          python build_timeline.py
+          python mix_audio.py
+
+      - name: Render 9:16 3D Explainer Video (1080x1920 @ 30fps)
+        run: python render_video.py --fmt jpeg --out out/google_maps_traffic_9x16.mp4
+
+      - name: Upload rendered MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: google-maps-traffic-9x16
+          path: out/google_maps_traffic_9x16.mp4
+          retention-days: 14

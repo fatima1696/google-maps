@@ -1,0 +1,79 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: SubMain,Arial,64,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,7,3,5,70,70,0,1
+Style: TitlePill,Arial,40,&H00000000,&H00000000,&H0015CCFA,&H0015CCFA,-1,0,0,0,100,100,1,0,3,20,0,8,50,50,140,1
+Style: StatOrange,Arial,114,&H001673F9,&H001673F9,&H000A1428,&H80000000,-1,0,0,0,100,100,1,0,1,10,4,8,50,50,235,1
+Style: StatYellow,Arial,110,&H0015CCFA,&H0015CCFA,&H000A1428,&H80000000,-1,0,0,0,100,100,1,0,1,10,4,8,50,50,235,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 2,0:00:00.00,0:00:02.60,TitlePill,,0,0,0,,{\fad(0,180)}HOW GOOGLE MAPS SEES TRAFFIC
+Dialogue: 1,0:00:12.05,0:00:13.70,StatYellow,,0,0,0,,{\move(540,295,540,235,0,140)\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)\t(1489,1649,\alpha&HFF&)}5 MPH
+Dialogue: 1,0:00:19.30,0:00:21.45,StatOrange,,0,0,0,,{\move(540,295,540,235,0,140)\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)\t(1989,2149,\alpha&HFF&)}65 → 15 MPH
+Dialogue: 1,0:00:25.95,0:00:26.72,StatYellow,,0,0,0,,{\move(540,295,540,235,0,140)\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)\t(609,769,\alpha&HFF&)}BERLIN
+Dialogue: 1,0:00:27.55,0:00:29.35,StatOrange,,0,0,0,,{\move(540,295,540,235,0,140)\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)\t(1640,1800,\alpha&HFF&)}99 PHONES
+Dialogue: 1,0:00:35.35,0:00:37.10,StatOrange,,0,0,0,,{\move(540,295,540,235,0,140)\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)\t(1590,1750,\alpha&HFF&)}FAKE JAM
+Dialogue: 1,0:00:41.15,0:00:42.55,StatYellow,,0,0,0,,{\move(540,295,540,235,0,140)\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)\t(1239,1399,\alpha&HFF&)}YOU ARE TRAFFIC
+Dialogue: 0,0:00:00.10,0:00:00.93,SubMain,,0,0,0,,{\c&H0015CCFA&}GOOGLE{\c&H00FFFFFF&}\N{\c&H0015CCFA&}MAPS{\c&H00FFFFFF&} CAN
+Dialogue: 0,0:00:00.93,0:00:01.64,SubMain,,0,0,0,,SEE A {\c&H0015CCFA&}TRAFFIC{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.64,0:00:02.40,SubMain,,0,0,0,,{\c&H0015CCFA&}JAM{\c&H00FFFFFF&}\NBEFORE {\c&H0015CCFA&}YOU{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.40,0:00:03.09,SubMain,,0,0,0,,EVER\NGET THERE
+Dialogue: 0,0:00:03.35,0:00:03.88,SubMain,,0,0,0,,SO HOW DOES
+Dialogue: 0,0:00:03.88,0:00:04.32,SubMain,,0,0,0,,IT {\c&H0015CCFA&}KNOW{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.58,0:00:05.08,SubMain,,0,0,0,,SEE
+Dialogue: 0,0:00:05.22,0:00:05.75,SubMain,,0,0,0,,IT'S\N{\c&H0015CCFA&}WATCHING{\c&H00FFFFFF&} YOUR
+Dialogue: 0,0:00:05.75,0:00:06.19,SubMain,,0,0,0,,{\c&H0015CCFA&}PHONE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.45,0:00:07.18,SubMain,,0,0,0,,EVERY\N{\c&H0015CCFA&}PHONE{\c&H00FFFFFF&} WITH
+Dialogue: 0,0:00:07.18,0:00:08.20,SubMain,,0,0,0,,{\c&H0015CCFA&}MAPS{\c&H00FFFFFF&}\NOPEN {\c&H0015CCFA&}QUIETLY{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.20,0:00:08.93,SubMain,,0,0,0,,SENDS\NBACK {\c&H0015CCFA&}WHERE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.93,0:00:09.41,SubMain,,0,0,0,,IT IS AND
+Dialogue: 0,0:00:09.41,0:00:10.11,SubMain,,0,0,0,,HOW {\c&H0015CCFA&}FAST{\c&H00FFFFFF&} IT'S
+Dialogue: 0,0:00:10.11,0:00:10.58,SubMain,,0,0,0,,{\c&H0015CCFA&}MOVING{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.84,0:00:11.71,SubMain,,0,0,0,,ONE\N{\c&H0015CCFA&}PHONE{\c&H00FFFFFF&} CRAWLING
+Dialogue: 0,0:00:11.71,0:00:12.73,SubMain,,0,0,0,,ALONG\NAT 5 MILES
+Dialogue: 0,0:00:12.73,0:00:13.41,SubMain,,0,0,0,,AN HOUR MEANS
+Dialogue: 0,0:00:13.41,0:00:13.94,SubMain,,0,0,0,,{\c&H0015CCFA&}NOTHING{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.19,0:00:14.77,SubMain,,0,0,0,,MAYBE\NTHEY JUST
+Dialogue: 0,0:00:14.77,0:00:15.46,SubMain,,0,0,0,,PULLED\NOVER FOR
+Dialogue: 0,0:00:15.46,0:00:16.00,SubMain,,0,0,0,,{\c&H0015CCFA&}COFFEE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.26,0:00:16.85,SubMain,,0,0,0,,BUT\NWHEN {\c&H0015CCFA&}HUNDREDS{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.85,0:00:17.40,SubMain,,0,0,0,,OF {\c&H0015CCFA&}PHONES{\c&H00FFFFFF&} ON
+Dialogue: 0,0:00:17.40,0:00:18.09,SubMain,,0,0,0,,THE\NSAME STRETCH
+Dialogue: 0,0:00:18.09,0:00:18.91,SubMain,,0,0,0,,OF\N{\c&H0015CCFA&}HIGHWAY{\c&H00FFFFFF&} ALL
+Dialogue: 0,0:00:18.91,0:00:20.13,SubMain,,0,0,0,,{\c&H0015CCFA&}DROP{\c&H00FFFFFF&} FROM {\c&H0015CCFA&}65{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.13,0:00:20.82,SubMain,,0,0,0,,TO {\c&H0015CCFA&}15{\c&H00FFFFFF&} AT
+Dialogue: 0,0:00:20.82,0:00:21.65,SubMain,,0,0,0,,THE SAME TIME
+Dialogue: 0,0:00:21.84,0:00:22.51,SubMain,,0,0,0,,THAT'S A {\c&H0015CCFA&}JAM{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.82,0:00:23.38,SubMain,,0,0,0,,AND THE {\c&H0015CCFA&}ROAD{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.38,0:00:24.13,SubMain,,0,0,0,,TURNS {\c&H0015CCFA&}RED{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.39,0:00:24.92,SubMain,,0,0,0,,AND\NHERE'S THE
+Dialogue: 0,0:00:24.92,0:00:25.72,SubMain,,0,0,0,,{\c&H0015CCFA&}CRAZY{\c&H00FFFFFF&} PART
+Dialogue: 0,0:00:25.96,0:00:26.63,SubMain,,0,0,0,,IN {\c&H0015CCFA&}BERLIN{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.89,0:00:27.59,SubMain,,0,0,0,,ONE\N{\c&H0015CCFA&}ARTIST{\c&H00FFFFFF&} PUT
+Dialogue: 0,0:00:27.59,0:00:28.58,SubMain,,0,0,0,,{\c&H0015CCFA&}99{\c&H00FFFFFF&} {\c&H0015CCFA&}PHONES{\c&H00FFFFFF&} IN
+Dialogue: 0,0:00:28.58,0:00:29.41,SubMain,,0,0,0,,A\NLITTLE {\c&H0015CCFA&}WAGON{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.50,0:00:30.34,SubMain,,0,0,0,,AND\NSLOWLY WALKED
+Dialogue: 0,0:00:30.34,0:00:30.78,SubMain,,0,0,0,,IT DOWN AN
+Dialogue: 0,0:00:30.78,0:00:31.43,SubMain,,0,0,0,,{\c&H0015CCFA&}EMPTY{\c&H00FFFFFF&} {\c&H0015CCFA&}STREET{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.69,0:00:32.68,SubMain,,0,0,0,,{\c&H0015CCFA&}GOOGLE{\c&H00FFFFFF&}\N{\c&H0015CCFA&}MAPS{\c&H00FFFFFF&} TURNED
+Dialogue: 0,0:00:32.68,0:00:33.48,SubMain,,0,0,0,,THAT\N{\c&H0015CCFA&}STREET{\c&H00FFFFFF&} {\c&H0015CCFA&}RED{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.74,0:00:34.57,SubMain,,0,0,0,,AND\NCARS STARTED
+Dialogue: 0,0:00:34.57,0:00:35.36,SubMain,,0,0,0,,{\c&H0015CCFA&}REROUTING{\c&H00FFFFFF&}\NAROUND
+Dialogue: 0,0:00:35.36,0:00:36.17,SubMain,,0,0,0,,A {\c&H0015CCFA&}TRAFFIC{\c&H00FFFFFF&} {\c&H0015CCFA&}JAM{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.17,0:00:37.10,SubMain,,0,0,0,,THAT\NDIDN'T {\c&H0015CCFA&}EXIST{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.36,0:00:37.95,SubMain,,0,0,0,,SO NEXT TIME
+Dialogue: 0,0:00:37.95,0:00:38.68,SubMain,,0,0,0,,YOUR\N{\c&H0015CCFA&}ROAD{\c&H00FFFFFF&} TURNS
+Dialogue: 0,0:00:38.68,0:00:39.05,SubMain,,0,0,0,,{\c&H0015CCFA&}RED{\c&H00FFFFFF&}
+Dialogue: 0,0:00:39.30,0:00:39.85,SubMain,,0,0,0,,{\c&H0015CCFA&}LOOK{\c&H00FFFFFF&} AROUND
+Dialogue: 0,0:00:40.06,0:00:40.67,SubMain,,0,0,0,,YOU'RE\NNOT {\c&H0015CCFA&}STUCK{\c&H00FFFFFF&}
+Dialogue: 0,0:00:40.67,0:00:40.90,SubMain,,0,0,0,,IN
+Dialogue: 0,0:00:41.17,0:00:41.39,SubMain,,0,0,0,,{\c&H0015CCFA&}YOU{\c&H00FFFFFF&} {\c&H0015CCFA&}ARE{\c&H00FFFFFF&} THE
+Dialogue: 0,0:00:41.39,0:00:41.97,SubMain,,0,0,0,,{\c&H0015CCFA&}TRAFFIC{\c&H00FFFFFF&}
