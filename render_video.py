@@ -89,7 +89,8 @@ def main() -> None:
                     print(f"  Frame {f+1}/{total_frames} ({fps_cur:.2f} fps, ETA {rem:.0f}s)", flush=True)
 
             ffmpeg_proc.stdin.close()
-            _, stderr_data = ffmpeg_proc.communicate()
+            stderr_data = ffmpeg_proc.stderr.read()
+            ffmpeg_proc.wait()
             if ffmpeg_proc.returncode != 0:
                 print("FFmpeg error:\n", stderr_data.decode("utf-8", errors="replace"))
                 sys.exit(ffmpeg_proc.returncode)
